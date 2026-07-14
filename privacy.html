@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Aegis</title>
+<style>
+  :root{
+    --bg:#0F0F1A; --surface:#1A1A2E; --border:#2E2E4A;
+    --text:#E8E8F0; --muted:#9898B0; --primary:#6B73FF; --accent:#52D3AA;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text); line-height:1.65;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:48px 20px 96px;
+  }
+  .wrap{max-width:720px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;margin-bottom:40px}
+  .badge{
+    width:44px;height:44px;border-radius:13px;flex:none;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+  }
+  .brand b{font-size:20px;letter-spacing:-.3px}
+  h1{font-size:32px;line-height:1.2;letter-spacing:-.8px;margin-bottom:8px}
+  .updated{color:var(--muted);font-size:14px;margin-bottom:32px}
+  h2{
+    font-size:19px;margin:36px 0 10px;letter-spacing:-.3px;
+    padding-top:20px;border-top:1px solid var(--border);
+  }
+  h2:first-of-type{border-top:none;padding-top:0}
+  p{margin-bottom:14px;color:#C9C9D8}
+  ul{margin:0 0 14px 22px;color:#C9C9D8}
+  li{margin-bottom:6px}
+  a{color:var(--accent)}
+  strong{color:var(--text)}
+  .callout{
+    background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);
+    border-radius:12px;padding:18px 20px;margin:24px 0;
+  }
+  .callout p:last-child{margin-bottom:0}
+  footer{
+    margin-top:56px;padding-top:24px;border-top:1px solid var(--border);
+    color:var(--muted);font-size:14px;
+  }
+  @media(prefers-color-scheme:light){
+    :root{--bg:#F8F7FF;--surface:#fff;--border:#E0DFF0;--text:#2D2D3F;--muted:#6B6B80}
+    p,ul{color:#4A4A5E}
+    a{color:#33B88C}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand"><div class="badge"></div><b>Aegis</b></div>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Ultimo aggiornamento: luglio 2026</p>
+
+  <p>La tua privacy è al centro di Aegis. Questa informativa spiega, in modo
+     chiaro, quali dati trattiamo e come.</p>
+
+  <div class="callout">
+    <p><strong>In breve:</strong> i tuoi contenuti personali — diario, umore,
+       statistiche — <strong>restano sul tuo dispositivo</strong> e non vengono
+       trasmessi a noi. Il diario è cifrato con il tuo PIN: nemmeno noi possiamo
+       leggerlo. Non serve un account. Raccogliamo solo statistiche di utilizzo
+       anonime e report di crash.</p>
+  </div>
+
+  <h2>1. Dati che restano sul tuo dispositivo</h2>
+  <p>I tuoi contenuti personali — check-in dell'umore, note del diario, streak,
+     minuti di pratica e preferenze — sono salvati sul tuo dispositivo.
+     <strong>Non vengono trasmessi a noi, né venduti, né condivisi con
+     terzi.</strong></p>
+
+  <h2>2. Il diario e il tuo PIN</h2>
+  <p>Il diario è cifrato (AES-256) con una chiave derivata dal PIN che scegli
+     tu. La chiave non viene mai salvata in chiaro e non lascia il dispositivo:
+     <strong>nemmeno noi possiamo leggere il tuo diario.</strong></p>
+  <p>Il diario cifrato è incluso nel backup del tuo sistema operativo (iCloud o
+     Google), così puoi ritrovarlo cambiando telefono. Nel backup finisce solo
+     il <em>testo cifrato</em>: senza il tuo PIN — che non viene mai incluso nel
+     backup — è illeggibile per chiunque, incluso chi avesse accesso al backup
+     stesso.</p>
+  <div class="callout">
+    <p><strong>Se dimentichi il PIN, il diario è irrecuperabile.</strong> Non
+       esiste alcun modo, nemmeno per noi, di reimpostarlo o di aggirarlo — ed è
+       esattamente ciò che lo rende sicuro.</p>
+  </div>
+
+  <h2>3. Account</h2>
+  <p>Aegis si usa senza registrazione: non serve un account e non ti chiediamo
+     l'email. La tua identità resta sul dispositivo. Non inviamo email
+     promozionali.</p>
+
+  <h2>4. Acquisti in-app</h2>
+  <p>Gli abbonamenti Premium sono gestiti da Apple App Store, Google Play e dal
+     provider RevenueCat. Il pagamento avviene tramite lo store: non riceviamo
+     né conserviamo i dati della tua carta.</p>
+
+  <h2>5. Diagnostica e crash</h2>
+  <p>Per migliorare la stabilità raccogliamo report di crash anonimi e aggregati
+     (Firebase Crashlytics). Questi report non includono i contenuti del tuo
+     diario né le note dei tuoi check-in.</p>
+
+  <h2>6. Statistiche di utilizzo</h2>
+  <p>Usiamo Firebase Analytics per capire quali funzioni vengono usate e
+     migliorare l'app. Registriamo solo eventi aggregati e non identificabili,
+     ad esempio:</p>
+  <ul>
+    <li>meditazione completata (identificativo e categoria della meditazione);</li>
+    <li>esercizio di respiro completato;</li>
+    <li>SOS avviato, suono ambientale riprodotto;</li>
+    <li>paywall visualizzato, acquisto completato;</li>
+    <li>schermate visitate all'interno dell'app.</li>
+  </ul>
+  <p>Del tuo umore registriamo <strong>esclusivamente il valore numerico</strong>
+     (da 1 a 5). <strong>Non trasmettiamo mai il testo delle note del diario né
+     le note associate all'umore</strong>: quei contenuti non lasciano il tuo
+     dispositivo.</p>
+
+  <h2>7. Notifiche</h2>
+  <p>I promemoria gentili sono generati localmente sul dispositivo e richiedono
+     il tuo permesso esplicito. Puoi disattivarli in qualsiasi momento dalle
+     impostazioni.</p>
+
+  <h2>8. I tuoi diritti (GDPR)</h2>
+  <p>Hai diritto di accedere, esportare ed eliminare i tuoi dati. Dalla
+     schermata <strong>Profilo</strong> dell'app puoi:</p>
+  <ul>
+    <li>esportare tutti i tuoi dati in formato JSON;</li>
+    <li>eliminare definitivamente i tuoi dati dal dispositivo.</li>
+  </ul>
+  <p>L'eliminazione è immediata e irreversibile. Per qualsiasi altra richiesta,
+     scrivici all'indirizzo in fondo.</p>
+
+  <h2>9. Minori</h2>
+  <p>Aegis non è destinata a minori di 16 anni e non raccoglie consapevolmente
+     i loro dati.</p>
+
+  <h2>10. Contatti</h2>
+  <p>Per qualsiasi richiesta relativa alla privacy puoi scriverci a:
+     <a href="mailto:aegis.privacy@gmail.com">aegis.privacy@gmail.com</a></p>
+
+  <div class="callout">
+    <p><strong>Nota importante:</strong> Aegis è uno strumento di benessere e
+       <strong>non sostituisce diagnosi, terapia o consulto medico
+       professionale</strong>. In caso di emergenza contatta sempre i servizi
+       sanitari del tuo Paese.</p>
+  </div>
+
+  <footer>
+    Aegis — <a href="support.html">Supporto</a>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aegis — Il tuo scudo contro l'ansia</title>
+<meta name="description" content="Aegis: meditazioni guidate, esercizi di respiro e diario privato cifrato. Uno spazio protetto per ritrovare la calma.">
+<style>
+  :root{
+    --bg:#0F0F1A; --surface:#1A1A2E; --border:#2E2E4A;
+    --text:#E8E8F0; --muted:#9898B0; --primary:#6B73FF; --accent:#52D3AA;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text); line-height:1.65; min-height:100vh;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    display:flex; align-items:center; justify-content:center;
+    padding:48px 20px;
+    background-image:radial-gradient(120% 70% at 50% -10%, #2A2A55 0%, #1A1A2E 45%, #0F0F1A 100%);
+  }
+  .wrap{max-width:560px;width:100%;text-align:center}
+  .badge{
+    width:76px;height:76px;border-radius:22px;margin:0 auto 28px;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    box-shadow:0 20px 50px rgba(107,115,255,.35);
+  }
+  h1{font-size:40px;letter-spacing:-1px;margin-bottom:12px}
+  .tag{color:var(--accent);font-weight:600;margin-bottom:20px}
+  p{color:#C9C9D8;margin-bottom:32px}
+  .links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .links a{
+    display:block;padding:14px 24px;border-radius:14px;text-decoration:none;
+    background:var(--surface);border:1px solid var(--border);color:var(--text);
+    font-weight:600;transition:border-color .2s;
+  }
+  .links a:hover{border-color:var(--accent)}
+  footer{margin-top:40px;color:var(--muted);font-size:13px}
+  @media(prefers-color-scheme:light){
+    :root{--bg:#F8F7FF;--surface:#fff;--border:#E0DFF0;--text:#2D2D3F;--muted:#6B6B80}
+    body{background-image:radial-gradient(120% 70% at 50% -10%, #EDECFF 0%, #F8F7FF 60%)}
+    p{color:#4A4A5E}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="badge"></div>
+  <h1>Aegis</h1>
+  <p class="tag">Il tuo scudo contro l'ansia</p>
+  <p>Meditazioni guidate, esercizi di respiro, tracciamento dell'umore e un
+     diario privato cifrato con il tuo PIN. Uno spazio protetto dove fermarti e
+     respirare.</p>
+  <div class="links">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Supporto</a>
+  </div>
+  <footer>Aegis · aegis.privacy@gmail.com</footer>
+</div>
+</body>
+</html>

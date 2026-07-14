@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supporto — Aegis</title>
+<style>
+  :root{
+    --bg:#0F0F1A; --surface:#1A1A2E; --border:#2E2E4A;
+    --text:#E8E8F0; --muted:#9898B0; --primary:#6B73FF; --accent:#52D3AA;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text); line-height:1.65;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:48px 20px 96px;
+  }
+  .wrap{max-width:720px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;margin-bottom:40px}
+  .badge{
+    width:44px;height:44px;border-radius:13px;flex:none;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+  }
+  .brand b{font-size:20px;letter-spacing:-.3px}
+  h1{font-size:32px;line-height:1.2;letter-spacing:-.8px;margin-bottom:24px}
+  h2{font-size:19px;margin:32px 0 10px;letter-spacing:-.3px}
+  p{margin-bottom:14px;color:#C9C9D8}
+  ul{margin:0 0 14px 22px;color:#C9C9D8}
+  li{margin-bottom:8px}
+  a{color:var(--accent)}
+  strong{color:var(--text)}
+  .callout{
+    background:var(--surface);border:1px solid var(--border);border-left:3px solid #FF6B6B;
+    border-radius:12px;padding:18px 20px;margin:28px 0;
+  }
+  .callout p:last-child{margin-bottom:0}
+  .contact{
+    background:var(--surface);border:1px solid var(--border);
+    border-radius:12px;padding:20px;margin:28px 0;text-align:center;
+  }
+  .contact a{font-size:18px;font-weight:600;text-decoration:none}
+  footer{
+    margin-top:56px;padding-top:24px;border-top:1px solid var(--border);
+    color:var(--muted);font-size:14px;
+  }
+  @media(prefers-color-scheme:light){
+    :root{--bg:#F8F7FF;--surface:#fff;--border:#E0DFF0;--text:#2D2D3F;--muted:#6B6B80}
+    p,ul{color:#4A4A5E}
+    a{color:#33B88C}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand"><div class="badge"></div><b>Aegis</b></div>
+
+  <h1>Supporto</h1>
+
+  <p>Hai bisogno di aiuto con l'app, o vuoi segnalare un problema? Scrivici:
+     rispondiamo di solito entro pochi giorni.</p>
+
+  <div class="contact">
+    <a href="mailto:aegis.privacy@gmail.com">aegis.privacy@gmail.com</a>
+  </div>
+
+  <div class="callout">
+    <p><strong>Se stai attraversando un momento difficile</strong>, questa
+       casella non è un servizio di emergenza e non è presidiata 24 ore su 24.
+       Aegis è uno strumento di benessere e non sostituisce diagnosi, terapia o
+       consulto professionale.</p>
+    <p>In caso di emergenza contatta i servizi del tuo Paese (in Italia:
+       <strong>112</strong>; Telefono Amico: <strong>02 2327 2327</strong>).
+       Trovi una linea di ascolto ovunque tu sia su
+       <a href="https://findahelpline.com">findahelpline.com</a> — e la stessa
+       lista è dentro l'app, alla voce <em>Hai bisogno di aiuto?</em></p>
+  </div>
+
+  <h2>Domande frequenti</h2>
+
+  <p><strong>I miei dati sono al sicuro?</strong><br>
+     Il diario è cifrato con una chiave derivata dal tuo PIN e può essere aperto
+     con FaceID o TouchID sul dispositivo che già lo conosce. Diario, umore e
+     statistiche non vengono mai inviati a noi.
+     Dettagli nella <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <p><strong>Serve un account?</strong><br>
+     No. Aegis funziona senza registrazione: apri e usi.</p>
+
+  <p><strong>Come gestisco o annullo l'abbonamento Premium?</strong><br>
+     Dalle impostazioni del tuo store (App Store o Google Play), nella sezione
+     Abbonamenti. Non gestiamo noi i pagamenti.</p>
+
+  <p><strong>Ho cambiato telefono: ritrovo i miei dati?</strong><br>
+     Sì. I dati sono inclusi nel backup del sistema operativo (iCloud o Google):
+     ripristinando il nuovo telefono da un backup li ritrovi, diario compreso.
+     Il diario ti verrà richiesto di sbloccarlo con il <strong>PIN</strong>: il
+     backup contiene solo il testo cifrato, e la chiave non viaggia con esso.</p>
+
+  <p><strong>Ho dimenticato il PIN del diario. Potete recuperarlo?</strong><br>
+     No, e non è un limite tecnico che possiamo aggirare: il diario è cifrato
+     con una chiave derivata dal tuo PIN, che non possediamo. <strong>Senza PIN
+     il diario è definitivamente illeggibile.</strong> Dalla schermata di sblocco
+     puoi solo scegliere di cancellarlo e ricominciare da capo.</p>
+
+  <p><strong>Come esporto o cancello i miei dati?</strong><br>
+     Dalla schermata <strong>Profilo</strong>: “Esporta i miei dati” (JSON) e
+     “Elimina account e dati”. L'eliminazione è immediata e irreversibile.</p>
+
+  <footer>
+    Aegis — <a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+</div>
+</body>
+</html>
